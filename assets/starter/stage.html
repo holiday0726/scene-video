@@ -1,0 +1,11 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><style>
+body{margin:0}canvas{width:100%;display:block}
+</style><canvas width="1920" height="1080"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/":"./node_modules/three/"}}</script>
+<script type="module">
+try {
+ const shot=window.__T;
+ const {draw}=await import('./scenes/'+shot.id+'/scene.js');
+ window.frame=async f=>{await draw(f/shot.fps,shot);return document.querySelector('canvas').toDataURL('image/jpeg',.965).split(',')[1]};
+} catch(e){window.failure=String(e)}
+</script></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "장면별 영상 제작"
+  short_description: "기획과 스토리보드부터 개별 장면 수정, 검수와 합본까지 진행합니다"
+  default_prompt: "$scene-video로 제품 영상의 기획과 대본을 정리하고 스토리보드 순서대로 제작해 줘."
